@@ -12,6 +12,14 @@ These are things that we saw and could not decide ourselves. Each one has the fa
 
 *Options.* (a) It is intended: then plugin authors should know that a refusal that is returned as data reads as an error in Mercury. (b) It is a side effect: the Python host could pass the result through unchanged. (c) Plugins could set the flag themselves. We have no preference.
 
+### Q1b. Is it on purpose that `${NAME}` is not expanded in `mcp.json`?
+
+*Facts.* Stock Hermes expands `${NAME}` in the `env` block of `mcp.json` from its own environment, and drops an entry whose variable is not set. Mercury expands `${PLUGIN_ROOT}`, `${PLUGIN_DATA}` and `${config.X}` (`crates/engine/src/plugins.rs`, lines 1407 and 1408 at `1ab0ffd1`), so a `${NAME}` arrives in the server as that literal text, and the entry's own value wins over the host's value. A test in this repository (`tests/proc_mercury_env.rs`) starts the binary the way Mercury would.
+
+*What we did.* The package declares one optional entry, `WHITEBOARD_DATA_DIR`, and the server treats any value that still contains `${` as not set. So it works on both hosts.
+
+*Options.* (a) It is intended: then a package author should know that only the three forms above are expanded. (b) It is not intended, and Mercury could expand `${NAME}` like stock Hermes. We only ask.
+
 ### Q2. What should a headless turn do about approval for plugin tools?
 
 *Facts.* In Mercury's default mode (`smart`), a turn that runs without a person asked for approval before each of four plugin tool calls. The test harness answered yes. Without an answer, an unattended turn would wait or deny. Stock Hermes asked nothing for the same tools.
