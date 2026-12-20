@@ -1,0 +1,266 @@
+{
+ "results": [
+  {
+   "name": "create/variant-none",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "create/variant-off",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "create/variant-on-empty",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "create/variant-unknown-std",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "create/layout-route",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "create/layout-columns",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "create/layout-map",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "create/bad-layout",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "create/no-layout",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "create/no-name",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "create/blank-name",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "create/name-cut-80",
+   "klass": "P",
+   "ok": false,
+   "notes": [
+    "RESULT DIFFERS\n   want {\"ok\": true, \"name\": \"\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\", \"sections\": 2, \"status\": \"Sent to Whiteboard. It opens as a new board the next time the Whiteboard page checks, within a few seconds while Hermes Desktop is open.\"}\n   got  {\"ok\": true, \"name\": \"\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\", \"sections\": 2, \"status\": \"Sent to Whiteboard. It opens as a new board the next time the Whiteboard page checks, within a few seconds while Hermes Desktop is open.\"}",
+    "FILES DIFFER only-python=[] only-candidate=[] changed=[('file', 'inbox/<NEW>')]",
+    "   ('file', 'inbox/<NEW>')\n   want {\"kind\": \"board\", \"name\": \"\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\", \"layout\": \"route\", \"sections\": [{\"title\": \"A\", \"label\": null, \"sticker\": null, \"notes\": []}, {\"title\": \"B\", \"label\": null, \"sticker\": null, \"notes\": []}]}\n   got  {\"kind\": \"board\", \"name\": \"\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\", \"layout\": \"route\", \"sections\": [{\"title\": \"A\", \"label\": null, \"sticker\": null, \"notes\": []}, {\"title\": \"B\", \"label\": null, \"sticker\": null, \"notes\": []}]}"
+   ],
+   "soft": []
+  },
+  {
+   "name": "create/one-section",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "create/two-sections",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "create/ten-sections",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "create/eleven-sections",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "create/sections-missing",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "create/sections-string",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "create/sections-object",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "create/section-not-object",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "create/section-no-title",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "create/section-blank-title",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "create/section-fields",
+   "klass": "P",
+   "ok": false,
+   "notes": [
+    "FILES DIFFER only-python=[] only-candidate=[] changed=[('file', 'inbox/<NEW>')]",
+    "   ('file', 'inbox/<NEW>')\n   want {\"kind\": \"board\", \"name\": \"N\", \"layout\": \"map\", \"sections\": [{\"title\": \"TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT\", \"label\": \"LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL\", \"sticker\": \"rocket\", \"notes\": []}, {\"title\": \"B\", \"label\": null, \"sticker\": null, \"notes\": [\n   got  {\"kind\": \"board\", \"name\": \"N\", \"layout\": \"map\", \"sections\": [{\"title\": \"TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT\", \"label\": \"LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL\", \"sticker\": \"rocket\", \"notes\": []}, {\"title\": \"B\", \"label\": null, \"sticker\": null, \"notes\": []"
+   ],
+   "soft": []
+  },
+  {
+   "name": "create/notes-forms",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "create/notes-seven-cut-to-six",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "create/note-text-cut-280",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "create/note-whitespace",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "create/name-numeric",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "create/name-true",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "create/layout-numeric",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "create/sections-list-of-notes-null",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "create/note-owner-list",
+   "klass": "N",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "create/notes-is-object",
+   "klass": "N",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "create/inbox-pre-50",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "create/inbox-pre-53",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  }
+ ],
+ "summary": {
+  "P": [
+   31,
+   33
+  ],
+  "N": [
+   2,
+   2
+  ]
+ }
+}

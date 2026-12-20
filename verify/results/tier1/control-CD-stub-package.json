@@ -1,0 +1,189 @@
+{
+ "results": [
+  {
+   "name": "list/none",
+   "klass": "P",
+   "ok": false,
+   "notes": [
+    "candidate: no reply to initialize s5_cd: 0 live connection(s), 0 of 4 tools found\ns5_cd error: whiteboard-rs \u203a whiteboard-rs: Broken pipe (os error 32)\n"
+   ],
+   "soft": []
+  },
+  {
+   "name": "list/off",
+   "klass": "P",
+   "ok": false,
+   "notes": [
+    "candidate: no reply to initialize s5_cd: 0 live connection(s), 0 of 4 tools found\ns5_cd error: whiteboard-rs \u203a whiteboard-rs: Broken pipe (os error 32)\n"
+   ],
+   "soft": []
+  },
+  {
+   "name": "list/on-empty",
+   "klass": "P",
+   "ok": false,
+   "notes": [
+    "candidate: no reply to initialize s5_cd: 0 live connection(s), 0 of 4 tools found\ns5_cd error: whiteboard-rs \u203a whiteboard-rs: Broken pipe (os error 32)\n"
+   ],
+   "soft": []
+  },
+  {
+   "name": "list/on-std",
+   "klass": "P",
+   "ok": false,
+   "notes": [
+    "candidate: no reply to initialize s5_cd: 0 live connection(s), 0 of 4 tools found\ns5_cd error: whiteboard-rs \u203a whiteboard-rs: Broken pipe (os error 32)\n"
+   ],
+   "soft": []
+  },
+  {
+   "name": "list/unknown-std",
+   "klass": "P",
+   "ok": false,
+   "notes": [
+    "candidate: no reply to initialize s5_cd: 0 live connection(s), 0 of 4 tools found\ns5_cd error: whiteboard-rs \u203a whiteboard-rs: Broken pipe (os error 32)\n"
+   ],
+   "soft": []
+  },
+  {
+   "name": "list/extra-args",
+   "klass": "P",
+   "ok": false,
+   "notes": [
+    "candidate: no reply to initialize s5_cd: 0 live connection(s), 0 of 4 tools found\ns5_cd error: whiteboard-rs \u203a whiteboard-rs: Broken pipe (os error 32)\n"
+   ],
+   "soft": []
+  },
+  {
+   "name": "list/tz-kuala-lumpur",
+   "klass": "P",
+   "ok": false,
+   "notes": [
+    "candidate: no reply to initialize s5_cd: 0 live connection(s), 0 of 4 tools found\ns5_cd error: whiteboard-rs \u203a whiteboard-rs: Broken pipe (os error 32)\n"
+   ],
+   "soft": []
+  },
+  {
+   "name": "list/tz-new-york",
+   "klass": "P",
+   "ok": false,
+   "notes": [
+    "candidate: no reply to initialize s5_cd: 0 live connection(s), 0 of 4 tools found\ns5_cd error: whiteboard-rs \u203a whiteboard-rs: Broken pipe (os error 32)\n"
+   ],
+   "soft": []
+  },
+  {
+   "name": "list/many-sections-cut-at-20",
+   "klass": "P",
+   "ok": false,
+   "notes": [
+    "candidate: no reply to initialize s5_cd: 0 live connection(s), 0 of 4 tools found\ns5_cd error: whiteboard-rs \u203a whiteboard-rs: Broken pipe (os error 32)\n"
+   ],
+   "soft": []
+  },
+  {
+   "name": "list/negative-stamp",
+   "klass": "P",
+   "ok": false,
+   "notes": [
+    "candidate: no reply to initialize s5_cd: 0 live connection(s), 0 of 4 tools found\ns5_cd error: whiteboard-rs \u203a whiteboard-rs: Broken pipe (os error 32)\n"
+   ],
+   "soft": []
+  },
+  {
+   "name": "list/zero-and-false-stamp",
+   "klass": "P",
+   "ok": false,
+   "notes": [
+    "candidate: no reply to initialize s5_cd: 0 live connection(s), 0 of 4 tools found\ns5_cd error: whiteboard-rs \u203a whiteboard-rs: Broken pipe (os error 32)\n"
+   ],
+   "soft": []
+  },
+  {
+   "name": "list/notes-is-string",
+   "klass": "N",
+   "ok": false,
+   "notes": [
+    "candidate: no reply to initialize s5_cd: 0 live connection(s), 0 of 4 tools found\ns5_cd error: whiteboard-rs \u203a whiteboard-rs: Broken pipe (os error 32)\n"
+   ],
+   "soft": []
+  },
+  {
+   "name": "list/empty-notes-and-sections",
+   "klass": "P",
+   "ok": false,
+   "notes": [
+    "candidate: no reply to initialize s5_cd: 0 live connection(s), 0 of 4 tools found\ns5_cd error: whiteboard-rs \u203a whiteboard-rs: Broken pipe (os error 32)\n"
+   ],
+   "soft": []
+  },
+  {
+   "name": "list/section-not-object",
+   "klass": "R",
+   "ok": false,
+   "notes": [
+    "candidate: no reply to initialize s5_cd: 0 live connection(s), 0 of 4 tools found\ns5_cd error: whiteboard-rs \u203a whiteboard-rs: Broken pipe (os error 32)\n"
+   ],
+   "soft": []
+  },
+  {
+   "name": "list/stamp-is-string",
+   "klass": "R",
+   "ok": false,
+   "notes": [
+    "candidate: no reply to initialize s5_cd: 0 live connection(s), 0 of 4 tools found\ns5_cd error: whiteboard-rs \u203a whiteboard-rs: Broken pipe (os error 32)\n"
+   ],
+   "soft": []
+  },
+  {
+   "name": "list/stamp-huge",
+   "klass": "N",
+   "ok": false,
+   "notes": [
+    "candidate: no reply to initialize s5_cd: 0 live connection(s), 0 of 4 tools found\ns5_cd error: whiteboard-rs \u203a whiteboard-rs: Broken pipe (os error 32)\n"
+   ],
+   "soft": []
+  },
+  {
+   "name": "list/float-stamp",
+   "klass": "N",
+   "ok": false,
+   "notes": [
+    "candidate: no reply to initialize s5_cd: 0 live connection(s), 0 of 4 tools found\ns5_cd error: whiteboard-rs \u203a whiteboard-rs: Broken pipe (os error 32)\n"
+   ],
+   "soft": []
+  },
+  {
+   "name": "list/stamp-is-list",
+   "klass": "R",
+   "ok": false,
+   "notes": [
+    "candidate: no reply to initialize s5_cd: 0 live connection(s), 0 of 4 tools found\ns5_cd error: whiteboard-rs \u203a whiteboard-rs: Broken pipe (os error 32)\n"
+   ],
+   "soft": []
+  },
+  {
+   "name": "list/stamp-is-object",
+   "klass": "R",
+   "ok": false,
+   "notes": [
+    "candidate: no reply to initialize s5_cd: 0 live connection(s), 0 of 4 tools found\ns5_cd error: whiteboard-rs \u203a whiteboard-rs: Broken pipe (os error 32)\n"
+   ],
+   "soft": []
+  }
+ ],
+ "summary": {
+  "P": [
+   0,
+   12
+  ],
+  "N": [
+   0,
+   3
+  ],
+  "R": [
+   0,
+   4
+  ]
+ }
+}

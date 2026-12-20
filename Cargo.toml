@@ -1,0 +1,43 @@
+[package]
+name = "whiteboard-rs"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+serde_json = { version = "1", features = ["preserve_order"] }
+chrono = "0.4"
+uuid = { version = "1", features = ["v4"] }
+
+[dev-dependencies]
+tempfile = "3"
+
+[profile.mutants]
+inherits = "test"
+debug = "none"
+
+# Strict lint table. It forbids unsafe code and the shortcuts that hide problems:
+# muted lints, placeholders, dropped results, unwrap, expect and panic.
+# The `pedantic` group is not used: with `#[allow]` forbidden, its noise has no outlet.
+# Rule for this crate: a lint that seems wrong for one place is fixed in the code, never muted.
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[lints.clippy]
+# Ownership: borrow, do not copy.
+clone_on_ref_ptr = "deny"
+redundant_clone = "deny"
+unnecessary_to_owned = "deny"
+needless_pass_by_value = "deny"
+# Panics: propagate errors with `?`.
+unwrap_used = "deny"
+expect_used = "deny"
+panic = "deny"
+# Shortcuts: no placeholders, no muted lints, no dropped results.
+todo = "deny"
+unimplemented = "deny"
+dbg_macro = "deny"
+allow_attributes = "deny"
+allow_attributes_without_reason = "deny"
+let_underscore_must_use = "deny"

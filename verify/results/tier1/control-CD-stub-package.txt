@@ -1,0 +1,78 @@
+FAIL [P] list/none
+   candidate: no reply to initialize s5_cd: 0 live connection(s), 0 of 4 tools found
+s5_cd error: whiteboard-rs › whiteboard-rs: Broken pipe (os error 32)
+
+FAIL [P] list/off
+   candidate: no reply to initialize s5_cd: 0 live connection(s), 0 of 4 tools found
+s5_cd error: whiteboard-rs › whiteboard-rs: Broken pipe (os error 32)
+
+FAIL [P] list/on-empty
+   candidate: no reply to initialize s5_cd: 0 live connection(s), 0 of 4 tools found
+s5_cd error: whiteboard-rs › whiteboard-rs: Broken pipe (os error 32)
+
+FAIL [P] list/on-std
+   candidate: no reply to initialize s5_cd: 0 live connection(s), 0 of 4 tools found
+s5_cd error: whiteboard-rs › whiteboard-rs: Broken pipe (os error 32)
+
+FAIL [P] list/unknown-std
+   candidate: no reply to initialize s5_cd: 0 live connection(s), 0 of 4 tools found
+s5_cd error: whiteboard-rs › whiteboard-rs: Broken pipe (os error 32)
+
+FAIL [P] list/extra-args
+   candidate: no reply to initialize s5_cd: 0 live connection(s), 0 of 4 tools found
+s5_cd error: whiteboard-rs › whiteboard-rs: Broken pipe (os error 32)
+
+FAIL [P] list/tz-kuala-lumpur
+   candidate: no reply to initialize s5_cd: 0 live connection(s), 0 of 4 tools found
+s5_cd error: whiteboard-rs › whiteboard-rs: Broken pipe (os error 32)
+
+FAIL [P] list/tz-new-york
+   candidate: no reply to initialize s5_cd: 0 live connection(s), 0 of 4 tools found
+s5_cd error: whiteboard-rs › whiteboard-rs: Broken pipe (os error 32)
+
+FAIL [P] list/many-sections-cut-at-20
+   candidate: no reply to initialize s5_cd: 0 live connection(s), 0 of 4 tools found
+s5_cd error: whiteboard-rs › whiteboard-rs: Broken pipe (os error 32)
+
+FAIL [P] list/negative-stamp
+   candidate: no reply to initialize s5_cd: 0 live connection(s), 0 of 4 tools found
+s5_cd error: whiteboard-rs › whiteboard-rs: Broken pipe (os error 32)
+
+FAIL [P] list/zero-and-false-stamp
+   candidate: no reply to initialize s5_cd: 0 live connection(s), 0 of 4 tools found
+s5_cd error: whiteboard-rs › whiteboard-rs: Broken pipe (os error 32)
+
+FAIL [N] list/notes-is-string
+   candidate: no reply to initialize s5_cd: 0 live connection(s), 0 of 4 tools found
+s5_cd error: whiteboard-rs › whiteboard-rs: Broken pipe (os error 32)
+
+FAIL [P] list/empty-notes-and-sections
+   candidate: no reply to initialize s5_cd: 0 live connection(s), 0 of 4 tools found
+s5_cd error: whiteboard-rs › whiteboard-rs: Broken pipe (os error 32)
+
+FAIL [R] list/section-not-object
+   candidate: no reply to initialize s5_cd: 0 live connection(s), 0 of 4 tools found
+s5_cd error: whiteboard-rs › whiteboard-rs: Broken pipe (os error 32)
+
+FAIL [R] list/stamp-is-string
+   candidate: no reply to initialize s5_cd: 0 live connection(s), 0 of 4 tools found
+s5_cd error: whiteboard-rs › whiteboard-rs: Broken pipe (os error 32)
+
+FAIL [N] list/stamp-huge
+   candidate: no reply to initialize s5_cd: 0 live connection(s), 0 of 4 tools found
+s5_cd error: whiteboard-rs › whiteboard-rs: Broken pipe (os error 32)
+
+FAIL [N] list/float-stamp
+   candidate: no reply to initialize s5_cd: 0 live connection(s), 0 of 4 tools found
+s5_cd error: whiteboard-rs › whiteboard-rs: Broken pipe (os error 32)
+
+FAIL [R] list/stamp-is-list
+   candidate: no reply to initialize s5_cd: 0 live connection(s), 0 of 4 tools found
+s5_cd error: whiteboard-rs › whiteboard-rs: Broken pipe (os error 32)
+
+FAIL [R] list/stamp-is-object
+   candidate: no reply to initialize s5_cd: 0 live connection(s), 0 of 4 tools found
+s5_cd error: whiteboard-rs › whiteboard-rs: Broken pipe (os error 32)
+
+
+RESULT N 0/3  P 0/12  R 0/4  soft-notes 0  skipped 0

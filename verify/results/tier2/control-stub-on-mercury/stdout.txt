@@ -1,0 +1,10 @@
+
+running 1 test
+test plugins::s5_t2::s5_t2_chat ... 
+S5T2 FINAL MOCK-MISSING whiteboard_list
+S5T2 EVENTS 5
+S5T2 TOOLS none
+ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 1185 filtered out; finished in 0.05s
+

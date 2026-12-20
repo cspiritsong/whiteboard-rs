@@ -1,0 +1,15 @@
+FAIL [P] create/name-cut-80
+   RESULT DIFFERS
+   want {"ok": true, "name": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé", "sections": 2, "status": "Sent to Whiteboard. It opens as a new board the next time the Whiteboard page checks, within a few seconds while Hermes Desktop is open."}
+   got  {"ok": true, "name": "ééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé", "sections": 2, "status": "Sent to Whiteboard. It opens as a new board the next time the Whiteboard page checks, within a few seconds while Hermes Desktop is open."}
+   FILES DIFFER only-python=[] only-candidate=[] changed=[('file', 'inbox/<NEW>')]
+      ('file', 'inbox/<NEW>')
+   want {"kind": "board", "name": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé", "layout": "route", "sections": [{"title": "A", "label": null, "sticker": null, "notes": []}, {"title": "B", "label": null, "sticker": null, "notes": []}]}
+   got  {"kind": "board", "name": "ééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé", "layout": "route", "sections": [{"title": "A", "label": null, "sticker": null, "notes": []}, {"title": "B", "label": null, "sticker": null, "notes": []}]}
+FAIL [P] create/section-fields
+   FILES DIFFER only-python=[] only-candidate=[] changed=[('file', 'inbox/<NEW>')]
+      ('file', 'inbox/<NEW>')
+   want {"kind": "board", "name": "N", "layout": "map", "sections": [{"title": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT", "label": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL", "sticker": "rocket", "notes": []}, {"title": "B", "label": null, "sticker": null, "notes": [
+   got  {"kind": "board", "name": "N", "layout": "map", "sections": [{"title": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT", "label": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL", "sticker": "rocket", "notes": []}, {"title": "B", "label": null, "sticker": null, "notes": []
+
+RESULT N 2/2  P 31/33  soft-notes 0  skipped 0

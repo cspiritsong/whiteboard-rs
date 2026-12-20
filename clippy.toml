@@ -1,0 +1,10 @@
+# Lint settings for this crate. Keep this file in the crate folder.
+
+# Lint MSRV: clippy suggests no API newer than this. It matches Mercury's workspace (edition 2024, Rust 1.85).
+# The crate itself was built only with a current compiler (1.100.1).
+msrv = "1.85"
+# Test code may unwrap, expect and panic. A failed test must fail loudly. Production code may not.
+# Without these lines, `--all-targets` makes every unwrap in a test an error.
+allow-unwrap-in-tests = true
+allow-expect-in-tests = true
+allow-panic-in-tests = true

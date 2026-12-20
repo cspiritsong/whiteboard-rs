@@ -1,0 +1,1184 @@
+{
+ "results": [
+  {
+   "name": "list/none",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "list/off",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "list/on-empty",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "list/on-std",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "list/unknown-std",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "list/extra-args",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "list/tz-kuala-lumpur",
+   "klass": "P",
+   "ok": false,
+   "notes": [
+    "RESULT DIFFERS\n   want {\"ok\": true, \"boards\": [{\"board\": \"beta-2\", \"name\": \"Beta retro\", \"layout\": \"columns\", \"sections\": [\"Todo\", \"Doing\", \"Done\"], \"notes\": 5, \"updated\": \"2023-11-15 06:13\"}, {\"board\": \"delta\", \"name\": \"  Padded Name  \", \"layout\": \"columns\", \"sections\": [\"Todo\", \"Doing\", \"Done\"], \"notes\": 5, \"updated\": \"2023-11-15 06:13\"}, {\"board\": \"zz\", \"name\": \"Za\u017c\u00f3\u0142\u0107 \ud83d\udc18 g\u0119\u015bl\u0105\", \"layout\": \"columns\", \"sections\": [\"Tod\n   got  {\"ok\": true, \"boards\": [{\"board\": \"beta-2\", \"name\": \"Beta retro\", \"layout\": \"columns\", \"sections\": [\"Todo\", \"Doing\", \"Done\"], \"notes\": 5, \"updated\": \"2023-11-14 22:13\"}, {\"board\": \"delta\", \"name\": \"  Padded Name  \", \"layout\": \"columns\", \"sections\": [\"Todo\", \"Doing\", \"Done\"], \"notes\": 5, \"updated\": \"2023-11-14 22:13\"}, {\"board\": \"zz\", \"name\": \"Za\u017c\u00f3\u0142\u0107 \ud83d\udc18 g\u0119\u015bl\u0105\", \"layout\": \"columns\", \"sections\": [\"Tod"
+   ],
+   "soft": []
+  },
+  {
+   "name": "list/tz-new-york",
+   "klass": "P",
+   "ok": false,
+   "notes": [
+    "RESULT DIFFERS\n   want {\"ok\": true, \"boards\": [{\"board\": \"beta-2\", \"name\": \"Beta retro\", \"layout\": \"columns\", \"sections\": [\"Todo\", \"Doing\", \"Done\"], \"notes\": 5, \"updated\": \"2023-11-14 17:13\"}, {\"board\": \"delta\", \"name\": \"  Padded Name  \", \"layout\": \"columns\", \"sections\": [\"Todo\", \"Doing\", \"Done\"], \"notes\": 5, \"updated\": \"2023-11-14 17:13\"}, {\"board\": \"zz\", \"name\": \"Za\u017c\u00f3\u0142\u0107 \ud83d\udc18 g\u0119\u015bl\u0105\", \"layout\": \"columns\", \"sections\": [\"Tod\n   got  {\"ok\": true, \"boards\": [{\"board\": \"beta-2\", \"name\": \"Beta retro\", \"layout\": \"columns\", \"sections\": [\"Todo\", \"Doing\", \"Done\"], \"notes\": 5, \"updated\": \"2023-11-14 22:13\"}, {\"board\": \"delta\", \"name\": \"  Padded Name  \", \"layout\": \"columns\", \"sections\": [\"Todo\", \"Doing\", \"Done\"], \"notes\": 5, \"updated\": \"2023-11-14 22:13\"}, {\"board\": \"zz\", \"name\": \"Za\u017c\u00f3\u0142\u0107 \ud83d\udc18 g\u0119\u015bl\u0105\", \"layout\": \"columns\", \"sections\": [\"Tod"
+   ],
+   "soft": []
+  },
+  {
+   "name": "list/many-sections-cut-at-20",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "list/negative-stamp",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "list/zero-and-false-stamp",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "list/notes-is-string",
+   "klass": "N",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "list/empty-notes-and-sections",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "list/section-not-object",
+   "klass": "R",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "list/stamp-is-string",
+   "klass": "R",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "list/stamp-huge",
+   "klass": "N",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "list/float-stamp",
+   "klass": "N",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "list/stamp-is-list",
+   "klass": "R",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "list/stamp-is-object",
+   "klass": "R",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "read/bad-stamp-by-id-returns-early",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "read/bad-stamp-by-name-raises",
+   "klass": "R",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "read/no-boards-dir-bad-stamp-no-match",
+   "klass": "R",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "read/ref-00",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "read/ref-01",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "read/ref-02",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "read/ref-03",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "read/ref-04",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "read/ref-05",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "read/ref-06",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "read/ref-07",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "read/ref-08",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "read/ref-09",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "read/ref-10",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "read/ref-11",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "read/ref-12",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "read/ref-13",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "read/ref-14",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "read/ref-15",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "read/ref-16",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "read/ref-17",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "read/ref-18",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "read/ref-19",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "read/ref-20",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "read/ref-21",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "read/variant-none",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "read/variant-off",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "read/variant-on-empty",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "read/variant-unknown-std",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "read/board-missing",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "read/board-null",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "read/board-int",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "read/board-zero",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "read/board-true",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "read/board-false",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "read/board-empty-list",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "read/board-empty-obj",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "read/board-list",
+   "klass": "N",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "read/board-object",
+   "klass": "N",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "read/board-float",
+   "klass": "N",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "read/no-boards-dir-names-list",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "propose/variant-none",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "propose/variant-off",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "propose/variant-on-empty",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "propose/variant-unknown-std",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "propose/no-board",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "propose/no-summary",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "propose/blank-summary",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "propose/nothing",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "propose/nothing-empty-lists",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "propose/note-ok",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "propose/note-no-reason",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "propose/note-empty-text",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "propose/note-bad-section",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "propose/note-bad-sticker",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "propose/note-not-object",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "propose/note-long-text-cut-280",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "propose/note-emoji-cut-280",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "propose/note-whitespace-kinds",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "propose/note-numeric-text",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "propose/note-null-fields",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "propose/notes-21",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "propose/notes-20",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "propose/notes-is-string",
+   "klass": "N",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "propose/notes-is-object",
+   "klass": "N",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "propose/notes-is-zero",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "propose/group-ok",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "propose/group-one-id",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "propose/group-missing-id",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "propose/group-numeric-ids",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "propose/group-empty-ids-dropped",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "propose/group-no-title",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "propose/group-no-reason",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "propose/group-bad-sticker",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "propose/group-ids-cut-at-24",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "propose/group-not-object",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "propose/groups-9",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "propose/action-ok",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "propose/action-long-owner-due",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "propose/action-bad-section",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "propose/action-no-reason",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "propose/actions-11",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "propose/result-ok",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "propose/result-text-cut-1500",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "propose/result-unknown-note",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "propose/result-numeric-note",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "propose/result-empty-text",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "propose/result-no-reason",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "propose/result-notetext-cut",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "propose/results-11",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "propose/status-refused",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "propose/status-with-notes-refused",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "propose/status-21",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "propose/mixed-valid",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "propose/mixed-many-problems",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "propose/board-by-name",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "propose/board-ambiguous-prefix",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "propose/summary-cut-200",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "propose/summary-numeric",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "propose/inbox-pre-0",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "propose/inbox-pre-49",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "propose/inbox-pre-50",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "propose/inbox-pre-52",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "propose/raise-section-not-object",
+   "klass": "R",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "propose/raise-note-not-object",
+   "klass": "R",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "propose/raise-bad-stamp-by-name",
+   "klass": "R",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "propose/note-reason-numeric-list",
+   "klass": "N",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "propose/note-text-float",
+   "klass": "N",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "propose/note-text-list",
+   "klass": "N",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "propose/board-is-list",
+   "klass": "N",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "propose/group-notes-is-string",
+   "klass": "N",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "create/variant-none",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "create/variant-off",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "create/variant-on-empty",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "create/variant-unknown-std",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "create/layout-route",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "create/layout-columns",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "create/layout-map",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "create/bad-layout",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "create/no-layout",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "create/no-name",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "create/blank-name",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "create/name-cut-80",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "create/one-section",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "create/two-sections",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "create/ten-sections",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "create/eleven-sections",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "create/sections-missing",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "create/sections-string",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "create/sections-object",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "create/section-not-object",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "create/section-no-title",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "create/section-blank-title",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "create/section-fields",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "create/notes-forms",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "create/notes-seven-cut-to-six",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "create/note-text-cut-280",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "create/note-whitespace",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "create/name-numeric",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "create/name-true",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "create/layout-numeric",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "create/sections-list-of-notes-null",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "create/note-owner-list",
+   "klass": "N",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "create/notes-is-object",
+   "klass": "N",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "create/inbox-pre-50",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "create/inbox-pre-53",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  },
+  {
+   "name": "misc/unknown-tool-args-ignored",
+   "klass": "P",
+   "ok": true,
+   "notes": [],
+   "soft": []
+  }
+ ],
+ "summary": {
+  "P": [
+   140,
+   142
+  ],
+  "N": [
+   15,
+   15
+  ],
+  "R": [
+   9,
+   9
+  ]
+ }
+}

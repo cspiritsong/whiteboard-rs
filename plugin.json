@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "whiteboard-rs",
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "Rust MCP server with the four Whiteboard agent tools.",
+  "author": { "name": "cspiritsong" },
+  "keywords": ["whiteboard", "mcp", "rust"]
+}

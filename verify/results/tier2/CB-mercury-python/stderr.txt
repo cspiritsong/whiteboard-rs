@@ -1,0 +1,5 @@
+s5_t2: approval asked, answer yes: ToolCall { id: "call_1", name: "mcp_whiteboard__whiteboard_list", arguments: "{}" }
+s5_t2: approval asked, answer yes: ToolCall { id: "call_2", name: "mcp_whiteboard__whiteboard_read", arguments: "{\"board\": \"plan1\"}" }
+s5_t2: approval asked, answer yes: ToolCall { id: "call_3", name: "mcp_whiteboard__whiteboard_propose", arguments: "{\"board\": \"plan1\", \"summary\": \"Tier 2 check\", \"notes\": [{\"text\": \"Mock note\", \"reason\": \"Tier 2 chat run\"}]}" }
+s5_t2: approval asked, answer yes: ToolCall { id: "call_4", name: "mcp_whiteboard__whiteboard_create", arguments: "{\"name\": \"Retro\", \"layout\": \"columns\", \"sections\": [{\"title\": \"Good\"}, {\"title\": \"Bad\"}]}" }
+s5_t2: approvals answered yes: 4

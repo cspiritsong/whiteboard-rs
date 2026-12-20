@@ -1,0 +1,12 @@
+FAIL S1 the script ran to its end (final answer given, nothing missing) :: kinds=['aux']
+PASS S1b the host command exited 0
+FAIL S1c the final text reached the user output :: mock title
+
+FAIL S2 four results came back, in the order list, read, propose, create :: []
+FAIL S3a list: ok true, one board plan1 named Plan with 1 note :: None
+FAIL S3b read: ok true, board plan1, the note n1 with text hello :: None
+FAIL S3c propose: ok true, one note sent :: None
+FAIL S3d create: ok true, name Retro, 2 sections :: None
+FAIL S4a exactly two inbox files (one from propose, one from create) :: []
+PASS S4b no folder with `${` in its name under the run's home
+2 of 10 checks passed

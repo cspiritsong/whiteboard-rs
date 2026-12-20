@@ -1,0 +1,22 @@
+{
+ "mode": "ad",
+ "exit": 0,
+ "seconds": 54.4,
+ "cmd": [
+  "hermes",
+  "chat",
+  "-Q",
+  "-q",
+  "Use the whiteboard tools: list the boards, read board plan1, send one proposal to plan1, then create a board named Retro. Then say you are done.",
+  "-t",
+  "mcp-whiteboard-rs",
+  "--max-turns",
+  "8",
+  "--provider",
+  "custom",
+  "-m",
+  "mock-model"
+ ],
+ "port": 35685,
+ "processes_left_after_reap": 0
+}

@@ -1,0 +1,146 @@
+FAIL [P] list/none
+   candidate returned isError for a PARITY case: {"ok": false, "error": "No boards are visible yet. The person needs to open Whiteboard in Hermes Desktop and turn on Set
+FAIL [P] list/off
+   candidate returned isError for a PARITY case: {"ok": false, "error": "Chat access is off in Whiteboard. It starts off, and the person turns it on in Whiteboard under 
+FAIL [P] list/on-empty
+   candidate returned isError for a PARITY case: {"ok": false, "error": "No boards are visible yet. The person needs to open Whiteboard in Hermes Desktop and turn on Set
+FAIL [P] read/ref-07
+   candidate returned isError for a PARITY case: {"ok": false, "error": "No board matches ''.", "boards": ["Beta retro", "  Padded Name  ", "Zażółć 🐘 gęślą", "Alpha Plan
+FAIL [P] read/ref-10
+   candidate returned isError for a PARITY case: {"ok": false, "error": "No board matches 'other-id'.", "boards": ["Beta retro", "  Padded Name  ", "Zażółć 🐘 gęślą", "Al
+FAIL [P] read/ref-12
+   candidate returned isError for a PARITY case: {"ok": false, "error": "No board matches 'No id'.", "boards": ["Beta retro", "  Padded Name  ", "Zażółć 🐘 gęślą", "Alpha
+FAIL [P] read/ref-18
+   candidate returned isError for a PARITY case: {"ok": false, "error": "No board matches '../alpha'.", "boards": ["Beta retro", "  Padded Name  ", "Zażółć 🐘 gęślą", "Al
+FAIL [P] read/ref-19
+   candidate returned isError for a PARITY case: {"ok": false, "error": "No board matches 'alpha.json'.", "boards": ["Beta retro", "  Padded Name  ", "Zażółć 🐘 gęślą", "
+FAIL [P] read/ref-20
+   candidate returned isError for a PARITY case: {"ok": false, "error": "No board matches 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa'.", "bo
+FAIL [P] read/ref-21
+   candidate returned isError for a PARITY case: {"ok": false, "error": "No board matches 'NOPE'.", "boards": ["Beta retro", "  Padded Name  ", "Zażółć 🐘 gęślą", "Alpha 
+FAIL [P] read/variant-none
+   candidate returned isError for a PARITY case: {"ok": false, "error": "No boards are visible yet. The person needs to open Whiteboard in Hermes Desktop and turn on Set
+FAIL [P] read/variant-off
+   candidate returned isError for a PARITY case: {"ok": false, "error": "Chat access is off in Whiteboard. It starts off, and the person turns it on in Whiteboard under 
+FAIL [P] read/variant-on-empty
+   candidate returned isError for a PARITY case: {"ok": false, "error": "No boards are visible yet. The person needs to open Whiteboard in Hermes Desktop and turn on Set
+FAIL [P] read/board-missing
+   candidate returned isError for a PARITY case: {"ok": false, "error": "No board matches ''.", "boards": ["Beta retro", "  Padded Name  ", "Zażółć 🐘 gęślą", "Alpha Plan
+FAIL [P] read/board-null
+   candidate returned isError for a PARITY case: {"ok": false, "error": "No board matches ''.", "boards": ["Beta retro", "  Padded Name  ", "Zażółć 🐘 gęślą", "Alpha Plan
+FAIL [P] read/board-int
+   candidate returned isError for a PARITY case: {"ok": false, "error": "No board matches '5'.", "boards": ["Beta retro", "  Padded Name  ", "Zażółć 🐘 gęślą", "Alpha Pla
+FAIL [P] read/board-zero
+   candidate returned isError for a PARITY case: {"ok": false, "error": "No board matches ''.", "boards": ["Beta retro", "  Padded Name  ", "Zażółć 🐘 gęślą", "Alpha Plan
+FAIL [P] read/board-true
+   candidate returned isError for a PARITY case: {"ok": false, "error": "No board matches 'True'.", "boards": ["Beta retro", "  Padded Name  ", "Zażółć 🐘 gęślą", "Alpha 
+FAIL [P] read/board-false
+   candidate returned isError for a PARITY case: {"ok": false, "error": "No board matches ''.", "boards": ["Beta retro", "  Padded Name  ", "Zażółć 🐘 gęślą", "Alpha Plan
+FAIL [P] read/board-empty-list
+   candidate returned isError for a PARITY case: {"ok": false, "error": "No board matches ''.", "boards": ["Beta retro", "  Padded Name  ", "Zażółć 🐘 gęślą", "Alpha Plan
+FAIL [P] read/board-empty-obj
+   candidate returned isError for a PARITY case: {"ok": false, "error": "No board matches ''.", "boards": ["Beta retro", "  Padded Name  ", "Zażółć 🐘 gęślą", "Alpha Plan
+FAIL [P] read/no-boards-dir-names-list
+   candidate returned isError for a PARITY case: {"ok": false, "error": "No boards are visible yet. The person needs to open Whiteboard in Hermes Desktop and turn on Set
+FAIL [P] propose/variant-none
+   candidate returned isError for a PARITY case: {"ok": false, "error": "No boards are visible yet. The person needs to open Whiteboard in Hermes Desktop and turn on Set
+FAIL [P] propose/variant-off
+   candidate returned isError for a PARITY case: {"ok": false, "error": "Chat access is off in Whiteboard. It starts off, and the person turns it on in Whiteboard under 
+FAIL [P] propose/variant-on-empty
+   candidate returned isError for a PARITY case: {"ok": false, "error": "No boards are visible yet. The person needs to open Whiteboard in Hermes Desktop and turn on Set
+FAIL [P] propose/no-board
+   candidate returned isError for a PARITY case: {"ok": false, "error": "No board matches 'nope'.", "boards": ["Beta retro", "  Padded Name  ", "Zażółć 🐘 gęślą", "Alpha 
+FAIL [P] propose/no-summary
+   candidate returned isError for a PARITY case: {"ok": false, "error": "Add a one-line summary of what these changes do."}
+FAIL [P] propose/blank-summary
+   candidate returned isError for a PARITY case: {"ok": false, "error": "Add a one-line summary of what these changes do."}
+FAIL [P] propose/nothing
+   candidate returned isError for a PARITY case: {"ok": false, "error": "Nothing to propose: give notes, groups, actions, results or status."}
+FAIL [P] propose/nothing-empty-lists
+   candidate returned isError for a PARITY case: {"ok": false, "error": "Nothing to propose: give notes, groups, actions, results or status."}
+FAIL [P] propose/note-no-reason
+   candidate returned isError for a PARITY case: {"ok": false, "error": "Nothing was sent. Fix these and call whiteboard_propose again.", "problems": ["notes[0]: add a s
+FAIL [P] propose/note-empty-text
+   candidate returned isError for a PARITY case: {"ok": false, "error": "Nothing was sent. Fix these and call whiteboard_propose again.", "problems": ["notes[0]: empty t
+FAIL [P] propose/note-bad-section
+   candidate returned isError for a PARITY case: {"ok": false, "error": "Nothing was sent. Fix these and call whiteboard_propose again.", "problems": ["notes[0]: no sect
+FAIL [P] propose/note-bad-sticker
+   candidate returned isError for a PARITY case: {"ok": false, "error": "Nothing was sent. Fix these and call whiteboard_propose again.", "problems": ["notes[0]: unknown
+FAIL [P] propose/note-not-object
+   candidate returned isError for a PARITY case: {"ok": false, "error": "Nothing was sent. Fix these and call whiteboard_propose again.", "problems": ["notes[0] is not a
+FAIL [P] propose/note-numeric-text
+   candidate returned isError for a PARITY case: {"ok": false, "error": "Nothing was sent. Fix these and call whiteboard_propose again.", "problems": ["notes[0]: add a s
+FAIL [P] propose/note-null-fields
+   candidate returned isError for a PARITY case: {"ok": false, "error": "Nothing was sent. Fix these and call whiteboard_propose again.", "problems": ["notes[0]: empty t
+FAIL [P] propose/notes-21
+   candidate returned isError for a PARITY case: {"ok": false, "error": "Too much at once: at most 20 notes, 8 groups, 10 actions, 10 results and 20 status marks."}
+FAIL [P] propose/notes-is-zero
+   candidate returned isError for a PARITY case: {"ok": false, "error": "Nothing to propose: give notes, groups, actions, results or status."}
+FAIL [P] propose/group-one-id
+   candidate returned isError for a PARITY case: {"ok": false, "error": "Nothing was sent. Fix these and call whiteboard_propose again.", "problems": ["groups[0]: a grou
+FAIL [P] propose/group-missing-id
+   candidate returned isError for a PARITY case: {"ok": false, "error": "Nothing was sent. Fix these and call whiteboard_propose again.", "problems": ["groups[0]: no not
+FAIL [P] propose/group-no-title
+   candidate returned isError for a PARITY case: {"ok": false, "error": "Nothing was sent. Fix these and call whiteboard_propose again.", "problems": ["groups[0]: give t
+FAIL [P] propose/group-no-reason
+   candidate returned isError for a PARITY case: {"ok": false, "error": "Nothing was sent. Fix these and call whiteboard_propose again.", "problems": ["groups[0]: add a 
+FAIL [P] propose/group-bad-sticker
+   candidate returned isError for a PARITY case: {"ok": false, "error": "Nothing was sent. Fix these and call whiteboard_propose again.", "problems": ["groups[0]: unknow
+FAIL [P] propose/group-not-object
+   candidate returned isError for a PARITY case: {"ok": false, "error": "Nothing was sent. Fix these and call whiteboard_propose again.", "problems": ["groups[0] is not 
+FAIL [P] propose/groups-9
+   candidate returned isError for a PARITY case: {"ok": false, "error": "Too much at once: at most 20 notes, 8 groups, 10 actions, 10 results and 20 status marks."}
+FAIL [P] propose/action-bad-section
+   candidate returned isError for a PARITY case: {"ok": false, "error": "Nothing was sent. Fix these and call whiteboard_propose again.", "problems": ["actions[0]: no se
+FAIL [P] propose/action-no-reason
+   candidate returned isError for a PARITY case: {"ok": false, "error": "Nothing was sent. Fix these and call whiteboard_propose again.", "problems": ["actions[0]: add a
+FAIL [P] propose/actions-11
+   candidate returned isError for a PARITY case: {"ok": false, "error": "Too much at once: at most 20 notes, 8 groups, 10 actions, 10 results and 20 status marks."}
+FAIL [P] propose/result-unknown-note
+   candidate returned isError for a PARITY case: {"ok": false, "error": "Nothing was sent. Fix these and call whiteboard_propose again.", "problems": ["results[0]: no no
+FAIL [P] propose/result-empty-text
+   candidate returned isError for a PARITY case: {"ok": false, "error": "Nothing was sent. Fix these and call whiteboard_propose again.", "problems": ["results[0]: empty
+FAIL [P] propose/result-no-reason
+   candidate returned isError for a PARITY case: {"ok": false, "error": "Nothing was sent. Fix these and call whiteboard_propose again.", "problems": ["results[0]: add a
+FAIL [P] propose/results-11
+   candidate returned isError for a PARITY case: {"ok": false, "error": "Too much at once: at most 20 notes, 8 groups, 10 actions, 10 results and 20 status marks."}
+FAIL [P] propose/status-refused
+   candidate returned isError for a PARITY case: {"ok": false, "error": "Nothing was sent. Status goes on a note without review, so only the chat a board is linked to ca
+FAIL [P] propose/status-with-notes-refused
+   candidate returned isError for a PARITY case: {"ok": false, "error": "Nothing was sent. Status goes on a note without review, so only the chat a board is linked to ca
+FAIL [P] propose/status-21
+   candidate returned isError for a PARITY case: {"ok": false, "error": "Too much at once: at most 20 notes, 8 groups, 10 actions, 10 results and 20 status marks."}
+FAIL [P] propose/mixed-many-problems
+   candidate returned isError for a PARITY case: {"ok": false, "error": "Nothing was sent. Fix these and call whiteboard_propose again.", "problems": ["notes[0]: empty t
+FAIL [P] propose/board-ambiguous-prefix
+   candidate returned isError for a PARITY case: {"ok": false, "error": "No board matches 'alpha'.", "boards": ["Alpha One", "Alpha Two"]}
+FAIL [P] create/variant-off
+   candidate returned isError for a PARITY case: {"ok": false, "error": "Chat access is off in Whiteboard. It starts off, and the person turns it on in Whiteboard under 
+FAIL [P] create/bad-layout
+   candidate returned isError for a PARITY case: {"ok": false, "error": "layout must be one of route, columns, map."}
+FAIL [P] create/no-layout
+   candidate returned isError for a PARITY case: {"ok": false, "error": "layout must be one of route, columns, map."}
+FAIL [P] create/no-name
+   candidate returned isError for a PARITY case: {"ok": false, "error": "Give the board a name."}
+FAIL [P] create/blank-name
+   candidate returned isError for a PARITY case: {"ok": false, "error": "Give the board a name."}
+FAIL [P] create/one-section
+   candidate returned isError for a PARITY case: {"ok": false, "error": "Give between 2 and 10 sections."}
+FAIL [P] create/eleven-sections
+   candidate returned isError for a PARITY case: {"ok": false, "error": "Give between 2 and 10 sections."}
+FAIL [P] create/sections-missing
+   candidate returned isError for a PARITY case: {"ok": false, "error": "Give between 2 and 10 sections."}
+FAIL [P] create/sections-string
+   candidate returned isError for a PARITY case: {"ok": false, "error": "Give between 2 and 10 sections."}
+FAIL [P] create/sections-object
+   candidate returned isError for a PARITY case: {"ok": false, "error": "Give between 2 and 10 sections."}
+FAIL [P] create/section-not-object
+   candidate returned isError for a PARITY case: {"ok": false, "error": "sections[0] needs a title."}
+FAIL [P] create/section-no-title
+   candidate returned isError for a PARITY case: {"ok": false, "error": "sections[1] needs a title."}
+FAIL [P] create/section-blank-title
+   candidate returned isError for a PARITY case: {"ok": false, "error": "sections[1] needs a title."}
+FAIL [P] create/layout-numeric
+   candidate returned isError for a PARITY case: {"ok": false, "error": "layout must be one of route, columns, map."}
+
+RESULT N 15/15  P 70/142  R 9/9  soft-notes 0  skipped 0

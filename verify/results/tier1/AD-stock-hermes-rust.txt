@@ -1,0 +1,10 @@
+FAIL [P] list/tz-kuala-lumpur
+   RESULT DIFFERS
+   want {"ok": true, "boards": [{"board": "beta-2", "name": "Beta retro", "layout": "columns", "sections": ["Todo", "Doing", "Done"], "notes": 5, "updated": "2023-11-15 06:13"}, {"board": "delta", "name": "  Padded Name  ", "layout": "columns", "sections": ["Todo", "Doing", "Done"], "notes": 5, "updated": "2023-11-15 06:13"}, {"board": "zz", "name": "Zażółć 🐘 gęślą", "layout": "columns", "sections": ["Tod
+   got  {"ok": true, "boards": [{"board": "beta-2", "name": "Beta retro", "layout": "columns", "sections": ["Todo", "Doing", "Done"], "notes": 5, "updated": "2023-11-14 22:13"}, {"board": "delta", "name": "  Padded Name  ", "layout": "columns", "sections": ["Todo", "Doing", "Done"], "notes": 5, "updated": "2023-11-14 22:13"}, {"board": "zz", "name": "Zażółć 🐘 gęślą", "layout": "columns", "sections": ["Tod
+FAIL [P] list/tz-new-york
+   RESULT DIFFERS
+   want {"ok": true, "boards": [{"board": "beta-2", "name": "Beta retro", "layout": "columns", "sections": ["Todo", "Doing", "Done"], "notes": 5, "updated": "2023-11-14 17:13"}, {"board": "delta", "name": "  Padded Name  ", "layout": "columns", "sections": ["Todo", "Doing", "Done"], "notes": 5, "updated": "2023-11-14 17:13"}, {"board": "zz", "name": "Zażółć 🐘 gęślą", "layout": "columns", "sections": ["Tod
+   got  {"ok": true, "boards": [{"board": "beta-2", "name": "Beta retro", "layout": "columns", "sections": ["Todo", "Doing", "Done"], "notes": 5, "updated": "2023-11-14 22:13"}, {"board": "delta", "name": "  Padded Name  ", "layout": "columns", "sections": ["Todo", "Doing", "Done"], "notes": 5, "updated": "2023-11-14 22:13"}, {"board": "zz", "name": "Zażółć 🐘 gęślą", "layout": "columns", "sections": ["Tod
+
+RESULT N 15/15  P 140/142  R 9/9  soft-notes 0  skipped 0

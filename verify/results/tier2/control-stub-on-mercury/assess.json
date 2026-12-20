@@ -1,0 +1,66 @@
+{
+ "cell": "cd",
+ "results_in_host_envelope": 0,
+ "results_in_mcp_content": 0,
+ "is_error_flags": [],
+ "checks": [
+  {
+   "name": "S1 the script ran to its end (final answer given, nothing missing)",
+   "ok": false,
+   "detail": "kinds=['missing']"
+  },
+  {
+   "name": "S1b the host command exited 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "S1c the final text reached the user output",
+   "ok": false,
+   "detail": "ins::s5_t2::s5_t2_chat ... \nS5T2 FINAL MOCK-MISSING whiteboard_list\nS5T2 EVENTS 5\nS5T2 TOOLS none\nok\n\ntest result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 1185 filtered out; finished in 0.05s\n\n"
+  },
+  {
+   "name": "S2 four results came back, in the order list, read, propose, create",
+   "ok": false,
+   "detail": "[]"
+  },
+  {
+   "name": "S3a list: ok true, one board plan1 named Plan with 1 note",
+   "ok": false,
+   "detail": "None"
+  },
+  {
+   "name": "S3b read: ok true, board plan1, the note n1 with text hello",
+   "ok": false,
+   "detail": "None"
+  },
+  {
+   "name": "S3c propose: ok true, one note sent",
+   "ok": false,
+   "detail": "None"
+  },
+  {
+   "name": "S3d create: ok true, name Retro, 2 sections",
+   "ok": false,
+   "detail": "None"
+  },
+  {
+   "name": "S4a exactly two inbox files (one from propose, one from create)",
+   "ok": false,
+   "detail": "[]"
+  },
+  {
+   "name": "S4b no folder with `${` in its name under the run's home",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "S5 the four normalised results equal the baseline cell's",
+   "ok": false,
+   "detail": "differs: ['list', 'read', 'propose', 'create']"
+  }
+ ],
+ "normalised_results": {},
+ "n_requests": 1,
+ "inbox": []
+}
