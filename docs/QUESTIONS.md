@@ -4,11 +4,11 @@ These are things that we saw and could not decide ourselves. Each one has the fa
 
 ## For Mercury
 
-### Q1. Is the error flag on `"ok": false` intended?
+### Q1. Is the error flag on results with an `"error"` key intended?
 
-*Facts.* Mercury's Python host sets `isError: true` on every tool result whose text contains `"ok": false`. For the Whiteboard plugin that is every ordinary refusal, such as "No board matches 'zzz'" or "Chat access is off". The text and the files are equal to what the plugin does under stock Hermes. A tool that comes from an MCP server (the Rust package) gets no such flag from Mercury.
+*Facts.* Mercury's Python host sets `isError: true` on every tool result whose parsed JSON object contains an `"error"` key (`crates/python-host/src/host.py`, line 559 at `1ab0ffd1`). In this suite that is all 72 of 142 parity refusals (each carries both `"ok": false` and `"error"`, such as "No board matches 'zzz'" or "Chat access is off"; zero `ok: true` parity results contain `"error"`). The text and the files are equal to what the plugin does under stock Hermes. A tool that comes from an MCP server (the Rust package) gets no such flag from Mercury.
 
-*What we did.* The Rust server returns `isError: false` for `ok: false`, as the Python function does. We added an opt-in oracle option so that the comparison can look past the flag.
+*What we did.* The Rust server returns `isError: false` for these ordinary refusals, as the Python function does. We added an opt-in oracle option (`--allow-iserror-on-ok-false`) so that the comparison can look past the flag.
 
 *Options.* (a) It is intended: then plugin authors should know that a refusal that is returned as data reads as an error in Mercury. (b) It is a side effect: the Python host could pass the result through unchanged. (c) Plugins could set the flag themselves. We have no preference.
 
@@ -26,7 +26,7 @@ These are things that we saw and could not decide ourselves. Each one has the fa
 
 *What we did.* The test answers each approval event with yes and records how many there were (4 in each turn).
 
-*Options.* Is there a setting, a plugin capability, or a trust level that lets a plugin say "these tools only read, or only write to an inbox that a person reviews"? The Whiteboard tools never change a board directly: proposals wait in an inbox for the person. That may justify a lighter policy. It is your call.
+*Options.* Is there a setting, a plugin capability, or a trust level for plugin tools? Two of the Whiteboard tools (`list`, `read`) are read-only; `propose` queues changes in an inbox for a person to review; `create` queues a new board in the inbox for the Whiteboard page to open (none of the four edits an existing board file directly). Whether that justifies a lighter policy is your call.
 
 ## For both hosts
 

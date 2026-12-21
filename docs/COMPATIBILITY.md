@@ -1,6 +1,6 @@
 # Compatibility: four combinations, three levels
 
-Versions tested (one of each, Linux, debug builds):
+Versions tested (one of each, Linux; Mercury built in debug mode, `whiteboard-rs` built with `--release`):
 
 - **Stock Hermes:** Hermes Agent v1.0.7 (2026.9.24), stable.
 - **Mercury:** the `main` branch at commit `1ab0ffd1` (workspace version 0.4.0).
@@ -31,9 +31,9 @@ When it matters: only if `TZ` is set for the host alone and differs from the sys
 
 ### 2. The error flag (CB)
 
-*Observed:* Mercury's Python host sets `isError: true` on every tool result whose text holds `"ok": false` (72 of the 142 parity cases). The text and the files are equal to the original in all 142. Mercury does not add the flag to a result that comes from an MCP server (CD). The Python function itself has no such flag. `whiteboard-rs` returns `isError: false` for `ok: false`, as the Python function does.
+*Observed:* Mercury's Python host sets `isError: true` on every tool result whose parsed JSON object contains an `"error"` key (`crates/python-host/src/host.py`, line 559 at `1ab0ffd1`). In this suite that is exactly the 72 of 142 parity results that carry both `"ok": false` and `"error"` (zero `ok: true` parity results contain `"error"`). The text and the files are equal to the original in all 142. Mercury does not add the flag to a result that comes from an MCP server (CD). The Python function itself has no such flag. `whiteboard-rs` returns `isError: false` for these ordinary refusals, as the Python function does.
 
-The strict oracle run fails 72 cases for this one reason (`verify/results/tier1/CB-mercury-python-strict.txt`). The oracle option `--allow-iserror-on-ok-false` ignores the flag on an `ok: false` result and still compares text and files (`...-with-iserror-option.txt`). The option is off by default. It does not excuse a changed text, a changed file, a missing flag on a raised failure, or an error flag on an `ok: true` result. The oracle's own mutation test proves that.
+The strict oracle run fails 72 cases for this one reason (`verify/results/tier1/CB-mercury-python-strict.txt`). The oracle option `--allow-iserror-on-ok-false` ignores the flag on an `ok: false` result and still compares text and files (`...-with-iserror-option.txt`). The option is keyed on `ok: false` because every flagged result in this suite carries both `"ok": false` and `"error"`; Mercury's own trigger is the `"error"` key. The option is off by default. It does not excuse a changed text, a changed file, a missing flag on a raised failure, or an error flag on an `ok: true` result. The oracle's own mutation test proves that.
 
 ### 3. How a tool reaches the model (level 3)
 
@@ -47,7 +47,7 @@ Both are host design choices. The assessor removes each envelope before it compa
 
 ### 4. Approval (Mercury)
 
-*Observed:* in Mercury's default (`smart`) mode a headless turn asks for approval before every outside tool call. There were four approval events in one turn, for the Rust package and the Python plugin alike. The test answered yes to each. Stock Hermes asked for nothing for these tools. An unattended Mercury turn would wait or deny; that is Mercury's policy for outside tools, not a property of the plugin.
+*Observed:* in Mercury's default (`smart`) mode, our headless test turn asked for approval before each of the four plugin tool calls, for the Rust package and the Python plugin alike. The test answered yes to each. Stock Hermes asked for nothing for these tools. *Inferred:* an unattended Mercury turn would wait or deny without an approval handler; that reflects Mercury's policy for outside tools, not a property of the plugin.
 
 ### 5. The Python plugin on Mercury needs a Python host
 

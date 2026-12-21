@@ -1,8 +1,8 @@
 # whiteboard-rs
 
-The four Hermes Whiteboard agent tools, as one portable plugin package with a native Rust server.
+The four Hermes Whiteboard agent tools, as a plugin package (source only: you build the native Rust server yourself).
 
-`whiteboard-rs` lets an AI agent list, read, propose changes to, and create Whiteboard boards. It is a Rust port of the MIT-licensed Whiteboard plugin for Hermes (credit: see [NOTICE.md](NOTICE.md)). It speaks MCP over stdio, and it ships as an Agent Plugins v1 package (`plugin.json` and `mcp.json`). So the same package can be installed on a host that reads that format, without a Python runtime.
+`whiteboard-rs` lets an AI agent list, read, propose changes to, and create Whiteboard boards. It is a Rust port of the MIT-licensed Whiteboard plugin for Hermes (credit: see [NOTICE.md](NOTICE.md)). It speaks MCP over stdio, and it ships as an Agent Plugins v1 package (`plugin.json` and `mcp.json`). Once the binary is built into `bin/`, the folder can be installed on a host that reads that format, without a Python runtime. A git install alone carries no binary (see *Build and install*).
 
 This repository has two jobs.
 
@@ -22,16 +22,18 @@ Every cell was tested at three levels. Level 1: the host loads the plugin and li
 
 | Cell | Level 2 (calls) | Level 3 (agent turn) | Verdict |
 |---|---|---|---|
-| AB | all 166 equal (the baseline) | 10 of 10 checks | works |
+| AB | all 166 equal (the baseline) | 10 of 10 checks (the baseline) | works |
 | AD | 164 of 166 equal | 11 of 11, equal to AB | works, one difference |
 | CB | all 166 equal, **with one oracle option** | 11 of 11, equal to AB | works, with differences |
 | CD | 164 of 166 equal | 11 of 11, equal to AB | works, one difference |
 
+*(AB has 10 checks because it is the baseline; the other three cells add an 11th check verifying that their normalised tool results match AB.)*
+
 The differences are small, and all are explained in [docs/COMPATIBILITY.md](docs/COMPATIBILITY.md). In short:
 
 - **Time zone (AD and CD, 2 cases).** Neither host passes `TZ` to a plugin server. The Python plugin runs inside the host and follows the host's `TZ`. The Rust server uses the system zone.
-- **Error flag (CB).** Mercury's Python host marks a tool result as an error whenever the text contains `"ok": false`. The text and the files are still equal to the original.
-- **Approval (Mercury).** In its default mode Mercury asks for approval before every outside tool call. Stock Hermes asked nothing.
+- **Error flag (CB).** Mercury's Python host sets `isError: true` on 72 of the 142 parity results. These are the ordinary refusals, which carry both `"ok": false` and an `"error"` key; Mercury's `crates/python-host/src/host.py` (line 559 at `1ab0ffd1`) checks for the `error` key. The text and the files still equal the original.
+- **Approval (Mercury).** In its default (`smart`) mode, Mercury asked for approval before each of the four plugin tool calls in our headless test turn. Stock Hermes asked nothing.
 
 What is **not** proven is listed in [docs/LIMITS.md](docs/LIMITS.md). Please read it before you rely on any of this.
 

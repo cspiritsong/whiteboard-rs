@@ -27,7 +27,7 @@ Cases cover list, read, propose and create with many inputs: limits and off-by-o
 
 Host cells use `--only /`, which selects the 166 cases whose names contain a slash and skips the 26 protocol checks (a host adds its own protocol layer, and the bridges identify themselves).
 
-The option `--allow-iserror-on-ok-false` is off by default. It makes the oracle ignore an `isError` flag on a result whose text holds `"ok": false`, and still compare text and files. It exists because of Mercury's Python host (see [COMPATIBILITY.md](COMPATIBILITY.md)).
+The option `--allow-iserror-on-ok-false` is off by default. It makes the oracle ignore an `isError` flag on a result whose text holds `"ok": false`, and still compare text and files. It exists because of Mercury's Python host, which triggers `isError` on an `"error"` key (`crates/python-host/src/host.py:559` at `1ab0ffd1`) — in this suite every flagged parity result carries both `"ok": false` and `"error"` (see [COMPATIBILITY.md](COMPATIBILITY.md)).
 
 ### Proving the oracle can fail
 
